@@ -10,8 +10,8 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1796706348,
-    "personastate": 3,
+    "lastlogoff": 1796836634,
+    "personastate": 0,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
@@ -19,28 +19,17 @@
     "loccountrycode": "BR"
   },
   "recent": {
-    "total_count": 5,
+    "total_count": 2,
     "games": [
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 2339,
+        "playtime_2weeks": 2269,
         "playtime_forever": 14141,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
         "playtime_windows_forever": 14090,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 1091500,
-        "name": "Cyberpunk 2077",
-        "playtime_2weeks": 88,
-        "playtime_forever": 211,
-        "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-        "playtime_windows_forever": 211,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
       },
       {
@@ -52,28 +41,6 @@
         "playtime_windows_forever": 24366,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 552520,
-        "name": "Far Cry 5",
-        "playtime_2weeks": 11,
-        "playtime_forever": 1573,
-        "img_icon_url": "928df2d32021f480499a97458068f62c45298e7a",
-        "playtime_windows_forever": 1573,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 431960,
-        "name": "Wallpaper Engine",
-        "playtime_2weeks": 8,
-        "playtime_forever": 6302,
-        "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
-        "playtime_windows_forever": 6300,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 1,
         "playtime_deck_forever": 0
       }
     ]
@@ -236,5 +203,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-08T17:31:08Z"
+  "updated_at": "2026-12-09T19:49:00Z"
 }
