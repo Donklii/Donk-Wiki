@@ -10,8 +10,8 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1797104265,
-    "personastate": 3,
+    "lastlogoff": 1797151490,
+    "personastate": 0,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
@@ -19,15 +19,15 @@
     "loccountrycode": "BR"
   },
   "recent": {
-    "total_count": 4,
+    "total_count": 6,
     "games": [
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 1899,
-        "playtime_forever": 14141,
+        "playtime_2weeks": 2193,
+        "playtime_forever": 14641,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 14090,
+        "playtime_windows_forever": 14590,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -55,6 +55,28 @@
         "playtime_deck_forever": 0
       },
       {
+        "appid": 250820,
+        "name": "SteamVR",
+        "playtime_2weeks": 31,
+        "playtime_forever": 14705,
+        "img_icon_url": "7f286d5ee22905b51663e0cea505e1c2f7500f36",
+        "playtime_windows_forever": 14534,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 171,
+        "playtime_deck_forever": 0
+      },
+      {
+        "appid": 2897700,
+        "name": "Arizona Sunshine® VR Remake",
+        "playtime_2weeks": 29,
+        "playtime_forever": 394,
+        "img_icon_url": "2b81f9a60dadf4c86f8c5894f35b918f881837ab",
+        "playtime_windows_forever": 394,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 0,
+        "playtime_deck_forever": 0
+      },
+      {
         "appid": 431960,
         "name": "Wallpaper Engine",
         "playtime_2weeks": 1,
@@ -69,7 +91,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 569511,
+    "total_playtime_minutes": 570041,
     "top_played": [
       {
         "appid": 271590,
@@ -224,5 +246,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-12T21:24:47Z"
+  "updated_at": "2026-12-13T20:44:25Z"
 }
