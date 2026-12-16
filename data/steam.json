@@ -10,13 +10,13 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1797239467,
+    "lastlogoff": 1797325316,
     "personastate": 1,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
     "personastateflags": 0,
-    "gameserversteamid": "90299660409570315",
+    "gameserversteamid": "90299720968503320",
     "gameextrainfo": "Deadlock",
     "gameid": "1422450",
     "loccountrycode": "BR"
@@ -27,10 +27,10 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 2098,
-        "playtime_forever": 14814,
+        "playtime_2weeks": 2179,
+        "playtime_forever": 15103,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 14763,
+        "playtime_windows_forever": 15052,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -94,7 +94,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 570224,
+    "total_playtime_minutes": 570513,
     "top_played": [
       {
         "appid": 271590,
@@ -249,5 +249,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-15T00:08:47Z"
+  "updated_at": "2026-12-16T01:48:20Z"
 }
