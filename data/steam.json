@@ -10,7 +10,7 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1797485933,
+    "lastlogoff": 1797576434,
     "personastate": 0,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
@@ -19,15 +19,15 @@
     "loccountrycode": "BR"
   },
   "recent": {
-    "total_count": 7,
+    "total_count": 8,
     "games": [
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 2309,
-        "playtime_forever": 15462,
+        "playtime_2weeks": 2236,
+        "playtime_forever": 15586,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 15411,
+        "playtime_windows_forever": 15535,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -44,6 +44,28 @@
         "playtime_deck_forever": 0
       },
       {
+        "appid": 218620,
+        "name": "PAYDAY 2",
+        "playtime_2weeks": 105,
+        "playtime_forever": 20122,
+        "img_icon_url": "8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494",
+        "playtime_windows_forever": 5008,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 0,
+        "playtime_deck_forever": 0
+      },
+      {
+        "appid": 250820,
+        "name": "SteamVR",
+        "playtime_2weeks": 85,
+        "playtime_forever": 14759,
+        "img_icon_url": "7f286d5ee22905b51663e0cea505e1c2f7500f36",
+        "playtime_windows_forever": 14587,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 171,
+        "playtime_deck_forever": 0
+      },
+      {
         "appid": 552520,
         "name": "Far Cry 5",
         "playtime_2weeks": 32,
@@ -52,17 +74,6 @@
         "playtime_windows_forever": 1606,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 250820,
-        "name": "SteamVR",
-        "playtime_2weeks": 31,
-        "playtime_forever": 14705,
-        "img_icon_url": "7f286d5ee22905b51663e0cea505e1c2f7500f36",
-        "playtime_windows_forever": 14534,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 171,
         "playtime_deck_forever": 0
       },
       {
@@ -75,23 +86,12 @@
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
-      },
-      {
-        "appid": 105600,
-        "name": "Terraria",
-        "playtime_2weeks": 7,
-        "playtime_forever": 7479,
-        "img_icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
-        "playtime_windows_forever": 7479,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
       }
     ]
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 570872,
+    "total_playtime_minutes": 571101,
     "top_played": [
       {
         "appid": 271590,
@@ -201,14 +201,15 @@
       {
         "appid": 218620,
         "name": "PAYDAY 2",
-        "playtime_forever": 20017,
+        "playtime_2weeks": 105,
+        "playtime_forever": 20122,
         "img_icon_url": "8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 4903,
+        "playtime_windows_forever": 5008,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1775506088,
+        "rtime_last_played": 1797566662,
         "content_descriptorids": [
           2,
           5
@@ -246,5 +247,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-17T12:12:52Z"
+  "updated_at": "2026-12-18T11:51:38Z"
 }
