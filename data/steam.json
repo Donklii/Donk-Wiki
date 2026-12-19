@@ -24,7 +24,7 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 2236,
+        "playtime_2weeks": 1933,
         "playtime_forever": 15586,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
         "playtime_windows_forever": 15535,
@@ -247,5 +247,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-18T11:51:38Z"
+  "updated_at": "2026-12-19T11:20:49Z"
 }
