@@ -11,7 +11,7 @@
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
     "lastlogoff": 1797576434,
-    "personastate": 0,
+    "personastate": 1,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
@@ -24,10 +24,10 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 1933,
-        "playtime_forever": 15586,
+        "playtime_2weeks": 2275,
+        "playtime_forever": 16067,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 15535,
+        "playtime_windows_forever": 16016,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -35,10 +35,10 @@
       {
         "appid": 1091500,
         "name": "Cyberpunk 2077",
-        "playtime_2weeks": 482,
-        "playtime_forever": 693,
+        "playtime_2weeks": 525,
+        "playtime_forever": 736,
         "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-        "playtime_windows_forever": 693,
+        "playtime_windows_forever": 736,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
@@ -91,7 +91,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 571101,
+    "total_playtime_minutes": 571625,
     "top_played": [
       {
         "appid": 271590,
@@ -247,5 +247,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-19T11:20:49Z"
+  "updated_at": "2026-12-20T11:28:26Z"
 }
