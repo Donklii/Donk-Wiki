@@ -10,7 +10,7 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1797851588,
+    "lastlogoff": 1797934476,
     "personastate": 0,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
@@ -24,10 +24,10 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 2441,
-        "playtime_forever": 16377,
+        "playtime_2weeks": 2540,
+        "playtime_forever": 16681,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 16326,
+        "playtime_windows_forever": 16630,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -35,10 +35,10 @@
       {
         "appid": 1091500,
         "name": "Cyberpunk 2077",
-        "playtime_2weeks": 525,
-        "playtime_forever": 736,
+        "playtime_2weeks": 566,
+        "playtime_forever": 777,
         "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-        "playtime_windows_forever": 736,
+        "playtime_windows_forever": 777,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
@@ -91,7 +91,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 571935,
+    "total_playtime_minutes": 572280,
     "top_played": [
       {
         "appid": 271590,
@@ -229,23 +229,19 @@
         "playtime_disconnected": 0
       },
       {
-        "appid": 292030,
-        "name": "The Witcher 3: Wild Hunt — Remastered",
-        "playtime_forever": 16625,
-        "img_icon_url": "7b52d11edee478d652ef4e7103e00644bed2c74c",
-        "has_community_visible_stats": true,
-        "playtime_windows_forever": 1406,
+        "appid": 1422450,
+        "name": "Deadlock",
+        "playtime_2weeks": 2540,
+        "playtime_forever": 16681,
+        "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
+        "playtime_windows_forever": 16630,
         "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
+        "playtime_linux_forever": 51,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1582756982,
-        "content_descriptorids": [
-          1,
-          5
-        ],
+        "rtime_last_played": 1797933499,
         "playtime_disconnected": 0
       }
     ]
   },
-  "updated_at": "2026-12-21T13:58:01Z"
+  "updated_at": "2026-12-22T13:18:45Z"
 }
