@@ -10,8 +10,8 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1798280989,
-    "personastate": 0,
+    "lastlogoff": 1798352240,
+    "personastate": 1,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
@@ -24,10 +24,10 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 3553,
-        "playtime_forever": 17694,
+        "playtime_2weeks": 3244,
+        "playtime_forever": 17886,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 17643,
+        "playtime_windows_forever": 17835,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -55,9 +55,20 @@
         "playtime_deck_forever": 0
       },
       {
+        "appid": 105600,
+        "name": "Terraria",
+        "playtime_2weeks": 62,
+        "playtime_forever": 7534,
+        "img_icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
+        "playtime_windows_forever": 7534,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 0,
+        "playtime_deck_forever": 0
+      },
+      {
         "appid": 250820,
         "name": "SteamVR",
-        "playtime_2weeks": 85,
+        "playtime_2weeks": 53,
         "playtime_forever": 14759,
         "img_icon_url": "7f286d5ee22905b51663e0cea505e1c2f7500f36",
         "playtime_windows_forever": 14587,
@@ -66,23 +77,12 @@
         "playtime_deck_forever": 0
       },
       {
-        "appid": 2897700,
-        "name": "Arizona Sunshine® VR Remake",
-        "playtime_2weeks": 29,
-        "playtime_forever": 394,
-        "img_icon_url": "2b81f9a60dadf4c86f8c5894f35b918f881837ab",
-        "playtime_windows_forever": 394,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 105600,
-        "name": "Terraria",
-        "playtime_2weeks": 7,
-        "playtime_forever": 7479,
-        "img_icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
-        "playtime_windows_forever": 7479,
+        "appid": 239140,
+        "name": "Dying Light",
+        "playtime_2weeks": 2,
+        "playtime_forever": 6083,
+        "img_icon_url": "d575b4ba3480fe20aaeda8e8f498c3e47033069d",
+        "playtime_windows_forever": 6083,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
@@ -91,7 +91,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 573293,
+    "total_playtime_minutes": 573542,
     "top_played": [
       {
         "appid": 271590,
@@ -231,17 +231,17 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 3553,
-        "playtime_forever": 17694,
+        "playtime_2weeks": 3244,
+        "playtime_forever": 17886,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 17643,
+        "playtime_windows_forever": 17835,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1798269163,
+        "rtime_last_played": 1798365586,
         "playtime_disconnected": 0
       }
     ]
   },
-  "updated_at": "2026-12-26T12:15:12Z"
+  "updated_at": "2026-12-27T12:29:34Z"
 }
