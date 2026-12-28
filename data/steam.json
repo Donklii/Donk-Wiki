@@ -10,8 +10,8 @@
     "avatarmedium": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_medium.jpg",
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
-    "lastlogoff": 1798352240,
-    "personastate": 1,
+    "lastlogoff": 1798456582,
+    "personastate": 0,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
@@ -24,10 +24,10 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 3244,
-        "playtime_forever": 17886,
+        "playtime_2weeks": 3570,
+        "playtime_forever": 18384,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 17835,
+        "playtime_windows_forever": 18333,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0
@@ -46,7 +46,7 @@
       {
         "appid": 1091500,
         "name": "Cyberpunk 2077",
-        "playtime_2weeks": 85,
+        "playtime_2weeks": 84,
         "playtime_forever": 777,
         "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
         "playtime_windows_forever": 777,
@@ -57,7 +57,7 @@
       {
         "appid": 105600,
         "name": "Terraria",
-        "playtime_2weeks": 62,
+        "playtime_2weeks": 54,
         "playtime_forever": 7534,
         "img_icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
         "playtime_windows_forever": 7534,
@@ -91,7 +91,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 573542,
+    "total_playtime_minutes": 574040,
     "top_played": [
       {
         "appid": 271590,
@@ -231,17 +231,17 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 3244,
-        "playtime_forever": 17886,
+        "playtime_2weeks": 3570,
+        "playtime_forever": 18384,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
-        "playtime_windows_forever": 17835,
+        "playtime_windows_forever": 18333,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 51,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1798365586,
+        "rtime_last_played": 1798456435,
         "playtime_disconnected": 0
       }
     ]
   },
-  "updated_at": "2026-12-27T12:29:34Z"
+  "updated_at": "2026-12-28T15:19:59Z"
 }
