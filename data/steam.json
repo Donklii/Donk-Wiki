@@ -11,11 +11,13 @@
     "avatarfull": "https://avatars.steamstatic.com/16552ee4be491763036edd628f5d585ad0d50034_full.jpg",
     "avatarhash": "16552ee4be491763036edd628f5d585ad0d50034",
     "lastlogoff": 1798632967,
-    "personastate": 0,
+    "personastate": 1,
     "realname": "Donk Lii",
     "primaryclanid": "103582791465667931",
     "timecreated": 1388190424,
     "personastateflags": 0,
+    "gameextrainfo": "Cyberpunk 2077",
+    "gameid": "1091500",
     "loccountrycode": "BR"
   },
   "recent": {
@@ -33,23 +35,23 @@
         "playtime_deck_forever": 0
       },
       {
+        "appid": 1091500,
+        "name": "Cyberpunk 2077",
+        "playtime_2weeks": 114,
+        "playtime_forever": 807,
+        "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
+        "playtime_windows_forever": 807,
+        "playtime_mac_forever": 0,
+        "playtime_linux_forever": 0,
+        "playtime_deck_forever": 0
+      },
+      {
         "appid": 218620,
         "name": "PAYDAY 2",
         "playtime_2weeks": 105,
         "playtime_forever": 20122,
         "img_icon_url": "8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494",
         "playtime_windows_forever": 5008,
-        "playtime_mac_forever": 0,
-        "playtime_linux_forever": 0,
-        "playtime_deck_forever": 0
-      },
-      {
-        "appid": 1091500,
-        "name": "Cyberpunk 2077",
-        "playtime_2weeks": 84,
-        "playtime_forever": 777,
-        "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-        "playtime_windows_forever": 777,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0
@@ -91,7 +93,7 @@
   },
   "owned": {
     "game_count": 209,
-    "total_playtime_minutes": 574657,
+    "total_playtime_minutes": 574687,
     "top_played": [
       {
         "appid": 271590,
@@ -243,5 +245,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T13:30:16Z"
+  "updated_at": "2026-12-31T13:45:34Z"
 }
